@@ -25,9 +25,9 @@ export function ServicesSection() {
   return (
     <section
       id="services"
-      className="scroll-mt-24 bg-cream py-8 sm:py-10 lg:py-12"
+      className="bg-sunlit-cream scroll-mt-24 py-8 sm:py-10 lg:py-12"
     >
-      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto w-full px-4 sm:px-6 lg:px-[0.75in]">
         <MotionWrapper>
           <SectionHeading
             eyebrow={SERVICES_SECTION_COPY.eyebrow}
@@ -51,7 +51,7 @@ export function ServicesSection() {
                   duration: prefersReducedMotion ? 0.25 : 0.65,
                   ease: EASE,
                 }}
-                className="overflow-hidden rounded-[2rem] border border-border-warm bg-white p-6 shadow-[0_18px_46px_-24px_rgba(53,35,21,0.16)] sm:p-8 lg:p-10"
+                className="overflow-hidden rounded-[2rem] border border-border-warm/90 bg-white/95 p-6 shadow-[0_20px_50px_-26px_rgba(43,29,18,0.16)] backdrop-blur-xs transition-colors duration-300 hover:border-yellow/75 sm:p-8 lg:p-10"
               >
                 <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-12">
                   {/* Primary Treatment Image */}

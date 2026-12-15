@@ -41,15 +41,21 @@ export function FeatureCard({
       whileHover={{ y: -4 }}
       transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
       className={cn(
-        "group flex h-full flex-col rounded-3xl border border-border-warm transition-all duration-300 hover:border-teal/35 hover:shadow-[0_18px_36px_-18px_rgba(53,35,21,0.18)]",
+        "group relative flex h-full flex-col overflow-hidden rounded-2xl border border-border-warm/90 transition-all duration-300 hover:border-yellow/80 hover:shadow-[0_20px_44px_-22px_rgba(43,29,18,0.16)]",
         variant === "cream"
-          ? "bg-cream/85 hover:bg-cream shadow-[0_8px_24px_-16px_rgba(53,35,21,0.12)]"
-          : "bg-white shadow-[0_10px_28px_-18px_rgba(53,35,21,0.14)]",
+          ? "bg-gradient-to-b from-cream/90 to-beige/55 hover:from-white hover:to-cream/90 shadow-[0_8px_24px_-18px_rgba(43,29,18,0.1)]"
+          : "bg-white/95 shadow-[0_12px_30px_-20px_rgba(43,29,18,0.12)]",
         compact ? "p-5" : "p-6 sm:p-7",
         className
       )}
     >
-      <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-teal/12 text-teal transition-colors duration-200 group-hover:bg-teal group-hover:text-white">
+      {/* Subtle golden top highlight line on hover */}
+      <span
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-yellow/80 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+      />
+
+      <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-yellow/40 bg-yellow-soft/75 text-brown shadow-2xs transition-all duration-200 group-hover:border-teal group-hover:bg-teal group-hover:text-white">
         <Icon className="h-5 w-5" aria-hidden="true" />
       </div>
 

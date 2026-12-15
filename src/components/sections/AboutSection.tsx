@@ -15,9 +15,9 @@ export function AboutSection() {
   return (
     <section
       id="about"
-      className="scroll-mt-24 border-y border-border-warm/70 bg-white py-8 sm:py-10 lg:py-12"
+      className="bg-porcelain scroll-mt-24 border-y border-border-warm/80 py-8 sm:py-10 lg:py-12"
     >
-      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto w-full px-4 sm:px-6 lg:px-[0.75in]">
         <div className="grid items-center gap-6 lg:grid-cols-12 lg:gap-8 xl:gap-10">
           {/* Left: Asymmetric Multi-Image Editorial Composition */}
           <div className="lg:col-span-6">

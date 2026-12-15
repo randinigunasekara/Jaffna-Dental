@@ -1,16 +1,18 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-cream: #FFF3E3;
-  --color-brown: #352315;
+  --color-cream: #FFF9EC;
+  --color-porcelain: #FFFEFA;
+  --color-brown: #2B1D12;
   --color-teal: #087C78;
   --color-teal-dark: #066360;
   --color-yellow: #FFD500;
-  --color-yellow-hover: #F2C900;
+  --color-yellow-hover: #F2C600;
+  --color-yellow-soft: #FFF1B8;
   --color-white: #FFFFFF;
-  --color-beige: #F8EBDD;
-  --color-muted: #786858;
-  --color-border-warm: #E8D9C8;
+  --color-beige: #F7EED6;
+  --color-muted: #6B5B4B;
+  --color-border-warm: #EAE0C6;
 
   --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
   --font-serif: var(--font-playfair), Georgia, Cambria, "Times New Roman", serif;
@@ -19,13 +21,13 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #FFF3E3;
-    color: #352315;
+    background-color: #FFF9EC;
+    color: #2B1D12;
   }
 
   body {
-    background-color: #FFF3E3;
-    color: #352315;
+    background-color: #FFF9EC;
+    color: #2B1D12;
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -34,8 +36,23 @@
 
   ::selection {
     background-color: #FFD500;
-    color: #352315;
+    color: #2B1D12;
   }
+}
+
+.bg-sunlit-hero {
+  background-color: #FFF9EC;
+  background-image:
+    radial-gradient(60% 55% at 82% 18%, rgba(255, 213, 0, 0.14) 0%, rgba(255, 213, 0, 0) 70%),
+    radial-gradient(45% 45% at 12% 85%, rgba(8, 124, 120, 0.06) 0%, rgba(8, 124, 120, 0) 70%),
+    linear-gradient(180deg, #FFFCF4 0%, #FFF7E4 100%);
+}
+
+.bg-sunlit-cream {
+  background-color: #FFF8E8;
+  background-image:
+    radial-gradient(50% 40% at 90% 10%, rgba(255, 213, 0, 0.09) 0%, rgba(255, 213, 0, 0) 70%),
+    linear-gradient(180deg, #FFFBF0 0%, #FFF6E0 100%);
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -11,10 +11,10 @@ export function ImageGallery() {
 
   return (
     <div className="relative">
-      {/* Subtle decorative warm shape behind gallery */}
+      {/* Subtle decorative warm-gold shape behind gallery */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-5 -left-5 hidden h-40 w-40 rounded-3xl border border-teal/20 bg-cream sm:block"
+        className="pointer-events-none absolute -top-5 -left-5 hidden h-40 w-40 rounded-3xl border border-yellow/45 bg-yellow-soft/45 sm:block"
       />
 
       <div className="relative grid grid-cols-12 gap-4 sm:gap-5">

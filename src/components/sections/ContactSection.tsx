@@ -16,9 +16,9 @@ export function ContactSection() {
   return (
     <section
       id="contact"
-      className="scroll-mt-24 bg-cream py-8 sm:py-10 lg:py-12"
+      className="bg-sunlit-cream scroll-mt-24 py-8 sm:py-10 lg:py-12"
     >
-      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto w-full px-4 sm:px-6 lg:px-[0.75in]">
         <div className="grid items-center gap-6 lg:grid-cols-12 lg:gap-8 xl:gap-10">
           {/* Left Side: Clinic Contact Information */}
           <MotionWrapper className="lg:col-span-5">

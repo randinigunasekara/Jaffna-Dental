@@ -18,22 +18,25 @@ export function SectionHeading({
   return (
     <div
       className={cn(
-        "space-y-3.5",
+        "space-y-4",
         align === "center" ? "mx-auto max-w-2xl text-center" : "max-w-2xl",
         className
       )}
     >
       <div
         className={cn(
-          "inline-flex items-center gap-2 text-[11px] font-semibold tracking-[0.2em] text-teal uppercase",
+          "inline-flex items-center gap-2 rounded-full border border-border-warm/90 bg-white/80 px-3.5 py-1.5 text-[11px] font-semibold tracking-[0.18em] text-teal uppercase shadow-[0_2px_10px_-4px_rgba(43,29,18,0.08)] backdrop-blur-xs",
           align === "center" && "justify-center"
         )}
       >
-        <span className="h-px w-6 bg-teal/60" aria-hidden="true" />
+        <span
+          className="h-2 w-2 rounded-full bg-yellow ring-2 ring-yellow/35"
+          aria-hidden="true"
+        />
         <span>{eyebrow}</span>
       </div>
 
-      <h2 className="font-serif text-3xl leading-[1.15] font-semibold tracking-tight text-brown sm:text-4xl lg:text-[2.6rem]">
+      <h2 className="font-serif text-3xl leading-[1.14] font-semibold tracking-tight text-brown sm:text-4xl lg:text-[2.65rem]">
         {title}
       </h2>
 

@@ -21,19 +21,19 @@ export function HeroSection() {
   return (
     <section
       id="home"
-      className="relative flex min-h-0 items-center overflow-hidden bg-cream pt-4 pb-8 sm:pt-6 sm:pb-10 lg:py-8"
+      className="bg-sunlit-hero relative flex min-h-0 items-center overflow-hidden pt-4 pb-8 sm:pt-6 sm:pb-10 lg:py-8"
     >
-      {/* Subtle Decorative Editorial Shapes */}
+      {/* Subtle Sunlit Editorial Glow Shapes */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-28 -right-24 h-[26rem] w-[26rem] rounded-full bg-beige/90 blur-3xl"
+        className="pointer-events-none absolute -top-28 -right-24 h-[28rem] w-[28rem] rounded-full bg-yellow/18 blur-3xl"
       />
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -bottom-28 -left-24 h-80 w-80 rounded-full bg-teal/[0.06] blur-3xl"
       />
 
-      <div className="relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="relative mx-auto w-full px-4 sm:px-6 lg:px-[0.75in]">
         <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-10 xl:gap-12">
           {/* Left Column: Editorial Heading, Description & Contact Info */}
           <motion.div
@@ -52,7 +52,7 @@ export function HeroSection() {
                 <span>{CLINIC_INFO.heroBrandBadge}</span>
               </span>
 
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-border-warm bg-beige px-3.5 py-1.5 text-xs font-semibold text-brown">
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-yellow/55 bg-yellow-soft/65 px-3.5 py-1.5 text-xs font-semibold text-brown shadow-2xs">
                 <Users className="h-3.5 w-3.5 text-teal" aria-hidden="true" />
                 <span>{CLINIC_INFO.heroFollowersBadge}</span>
               </span>
@@ -169,7 +169,7 @@ export function HeroSection() {
             {/* Subtle decorative architectural frame */}
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -right-4 -bottom-4 hidden h-[92%] w-[92%] rounded-[2.25rem] border border-teal/20 bg-beige/75 sm:block"
+              className="pointer-events-none absolute -right-4 -bottom-4 hidden h-[92%] w-[92%] rounded-[2.25rem] border border-yellow/45 bg-yellow-soft/45 sm:block"
             />
 
             {/* Primary Large Hero Photograph with Parallax */}

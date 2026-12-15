@@ -25,9 +25,9 @@ export function WhyChooseUsSection() {
   return (
     <section
       id="why-choose-us"
-      className="scroll-mt-24 border-y border-border-warm/70 bg-white py-8 sm:py-10 lg:py-12"
+      className="bg-porcelain scroll-mt-24 border-y border-border-warm/80 py-8 sm:py-10 lg:py-12"
     >
-      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto w-full px-4 sm:px-6 lg:px-[0.75in]">
         <MotionWrapper>
           <SectionHeading
             eyebrow={WHY_CHOOSE_SECTION_COPY.eyebrow}
@@ -92,14 +92,18 @@ export function WhyChooseUsSection() {
 
         {/* Highlighted Partnership Banner */}
         <MotionWrapper delay={0.12} className="mt-8 lg:mt-10">
-          <div className="relative overflow-hidden rounded-[2rem] bg-brown p-7 text-cream shadow-[0_24px_54px_-24px_rgba(53,35,21,0.45)] sm:p-9 lg:p-11">
-            <div
+          <div className="relative overflow-hidden rounded-[2rem] border border-yellow/25 bg-brown p-7 text-cream shadow-[0_28px_60px_-24px_rgba(43,29,18,0.45)] sm:p-9 lg:p-11">
+            <span
               aria-hidden="true"
-              className="pointer-events-none absolute -top-20 -right-16 h-64 w-64 rounded-full bg-teal/25 blur-3xl"
+              className="pointer-events-none absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-transparent via-yellow/70 to-transparent"
             />
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -bottom-24 left-1/3 h-48 w-48 rounded-full bg-yellow/10 blur-3xl"
+              className="pointer-events-none absolute -top-20 -right-16 h-64 w-64 rounded-full bg-yellow/18 blur-3xl"
+            />
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute -bottom-24 left-1/3 h-48 w-48 rounded-full bg-teal/20 blur-3xl"
             />
 
             <div className="relative flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
