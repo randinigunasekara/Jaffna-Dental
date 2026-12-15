@@ -21,7 +21,7 @@ export function HeroSection() {
   return (
     <section
       id="home"
-      className="relative flex min-h-[calc(100vh-110px)] items-center overflow-hidden bg-cream pt-8 pb-16 sm:pt-12 sm:pb-24 lg:py-16"
+      className="relative flex min-h-0 items-center overflow-hidden bg-cream pt-4 pb-8 sm:pt-6 sm:pb-10 lg:py-8"
     >
       {/* Subtle Decorative Editorial Shapes */}
       <div
@@ -33,8 +33,8 @@ export function HeroSection() {
         className="pointer-events-none absolute -bottom-28 -left-24 h-80 w-80 rounded-full bg-teal/[0.06] blur-3xl"
       />
 
-      <div className="relative mx-auto w-full max-w-[1920px] px-4 sm:px-6 lg:px-[0.5in]">
-        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-12 xl:gap-16">
+      <div className="relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-10 xl:gap-12">
           {/* Left Column: Editorial Heading, Description & Contact Info */}
           <motion.div
             initial={{ opacity: 0, y: prefersReducedMotion ? 0 : 24 }}

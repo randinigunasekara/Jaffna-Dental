@@ -14,7 +14,7 @@ export function TreatmentCard({ service }: TreatmentCardProps) {
     <motion.article
       whileHover={{ y: -5 }}
       transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
-      className="group flex h-full flex-col overflow-hidden rounded-[1.5rem] border border-border-warm bg-white shadow-[0_10px_28px_-18px_rgba(53,35,21,0.14)] transition-shadow duration-300 hover:border-teal/35 hover:shadow-[0_20px_42px_-18px_rgba(53,35,21,0.22)]"
+      className="group flex h-full flex-col overflow-hidden rounded-3xl border border-border-warm bg-white shadow-[0_10px_28px_-18px_rgba(53,35,21,0.14)] transition-shadow duration-300 hover:border-teal/35 hover:shadow-[0_20px_42px_-18px_rgba(53,35,21,0.22)]"
     >
       {/* Image Container with Hover Zoom */}
       <div className="relative aspect-[16/10] w-full overflow-hidden bg-beige">

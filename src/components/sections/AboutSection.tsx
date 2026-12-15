@@ -15,10 +15,10 @@ export function AboutSection() {
   return (
     <section
       id="about"
-      className="scroll-mt-24 border-y border-border-warm/70 bg-white py-20 sm:py-24 lg:py-28"
+      className="scroll-mt-24 border-y border-border-warm/70 bg-white py-8 sm:py-10 lg:py-12"
     >
-      <div className="mx-auto w-full max-w-[1920px] px-4 sm:px-6 lg:px-[0.5in]">
-        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-12 xl:gap-16">
+      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="grid items-center gap-6 lg:grid-cols-12 lg:gap-8 xl:gap-10">
           {/* Left: Asymmetric Multi-Image Editorial Composition */}
           <div className="lg:col-span-6">
             <ImageGallery />
@@ -41,7 +41,7 @@ export function AboutSection() {
             {/* Three Supporting Visual Highlight Cards */}
             <StaggerContainer
               staggerDelay={0.08}
-              className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3 lg:grid-cols-1 xl:grid-cols-3"
+              className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3 lg:grid-cols-1 xl:grid-cols-3"
             >
               {ABOUT_HIGHLIGHTS.map((item) => (
                 <StaggerItem key={item.id} className="h-full">
@@ -52,7 +52,7 @@ export function AboutSection() {
 
             {/* Subtle Editorial CTA */}
             <MotionWrapper delay={0.18}>
-              <div className="mt-8">
+              <div className="mt-6">
                 <a
                   href="#services"
                   className="group inline-flex items-center gap-2 rounded-full border border-teal/30 bg-cream px-6 py-3 text-sm font-semibold text-brown transition-all duration-200 hover:border-teal hover:bg-teal hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal"

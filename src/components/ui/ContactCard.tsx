@@ -23,7 +23,7 @@ export function ContactCard({
   className,
 }: ContactCardProps) {
   const cardClasses = cn(
-    "group flex items-start gap-4 rounded-2xl border border-border-warm bg-white/85 p-5 shadow-[0_8px_24px_-16px_rgba(53,35,21,0.12)] transition-all duration-200 hover:border-teal/35 hover:bg-white hover:shadow-[0_14px_30px_-16px_rgba(53,35,21,0.18)]",
+    "group flex items-start gap-4 rounded-3xl border border-border-warm bg-white/85 p-5 shadow-[0_8px_24px_-16px_rgba(53,35,21,0.12)] transition-all duration-200 hover:border-teal/35 hover:bg-white hover:shadow-[0_14px_30px_-16px_rgba(53,35,21,0.18)]",
     className
   );
 

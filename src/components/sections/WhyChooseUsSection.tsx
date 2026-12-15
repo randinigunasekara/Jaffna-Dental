@@ -25,9 +25,9 @@ export function WhyChooseUsSection() {
   return (
     <section
       id="why-choose-us"
-      className="scroll-mt-24 border-y border-border-warm/70 bg-white py-20 sm:py-24 lg:py-28"
+      className="scroll-mt-24 border-y border-border-warm/70 bg-white py-8 sm:py-10 lg:py-12"
     >
-      <div className="mx-auto w-full max-w-[1920px] px-4 sm:px-6 lg:px-[0.5in]">
+      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <MotionWrapper>
           <SectionHeading
             eyebrow={WHY_CHOOSE_SECTION_COPY.eyebrow}
@@ -37,7 +37,7 @@ export function WhyChooseUsSection() {
         </MotionWrapper>
 
         {/* Balanced Split-Screen Layout */}
-        <div className="mt-12 grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+        <div className="mt-8 grid items-center gap-6 lg:grid-cols-12 lg:gap-8">
           {/* Left Side: Consultation Photo + Overlapping Equipment Photo with Parallax */}
           <motion.div
             initial={{ opacity: 0, y: prefersReducedMotion ? 0 : 20 }}
@@ -91,7 +91,7 @@ export function WhyChooseUsSection() {
         </div>
 
         {/* Highlighted Partnership Banner */}
-        <MotionWrapper delay={0.12} className="mt-14 lg:mt-20">
+        <MotionWrapper delay={0.12} className="mt-8 lg:mt-10">
           <div className="relative overflow-hidden rounded-[2rem] bg-brown p-7 text-cream shadow-[0_24px_54px_-24px_rgba(53,35,21,0.45)] sm:p-9 lg:p-11">
             <div
               aria-hidden="true"

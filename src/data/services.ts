@@ -9,10 +9,6 @@ export interface FeaturedServiceShowcase {
     src: string;
     alt: string;
   };
-  detailImage: {
-    src: string;
-    alt: string;
-  };
   partnerLabel: string;
   highlights: string[];
 }
@@ -47,10 +43,6 @@ export const FEATURED_SERVICES: FeaturedServiceShowcase[] = [
       src: "/images/clear-aligners.jpg",
       alt: "Transparent custom-moulded orthodontic clear aligner trays",
     },
-    detailImage: {
-      src: "/images/clear-aligners-detail.jpg",
-      alt: "Close-up of a hand holding a transparent clear dental aligner",
-    },
     partnerLabel: "With Jaffna Dental Implant Centre",
     highlights: [
       "Nearly invisible daily wear",
@@ -71,10 +63,6 @@ export const FEATURED_SERVICES: FeaturedServiceShowcase[] = [
       src: "/images/dental-implants.jpg",
       alt: "Precision ceramic crown and titanium dental implant model",
     },
-    detailImage: {
-      src: "/images/dental-implants-detail.jpg",
-      alt: "Anatomical cross-section model illustrating how a dental implant supports a replacement tooth",
-    },
     partnerLabel: "With Jaffna Dental Implant Centre",
     highlights: [
       "Natural appearance & comfort",
@@ -91,7 +79,7 @@ export const ADDITIONAL_SERVICES: DentalServiceCard[] = [
     category: "Oral Hygiene",
     description:
       "Gentle professional scaling to remove hardened tartar and plaque deposits, helping protect gums and maintain fresh breath.",
-    imageSrc: "/images/tartar-removal.jpg",
+    imageSrc: "/images/tartar-removal.jfif",
     imageAlt: "Dental mirror examination during a gentle professional teeth cleaning",
   },
   {
@@ -109,7 +97,7 @@ export const ADDITIONAL_SERVICES: DentalServiceCard[] = [
     category: "Personal Guidance",
     description:
       "One-on-one consultations to discuss dental concerns, review findings clearly, and plan comfortable next steps.",
-    imageSrc: "/images/patient-care.jpg",
+    imageSrc: "/images/patient-care.jfif",
     imageAlt: "Dentist reviewing patient dental treatment information in a calm clinical setting",
   },
   {
@@ -127,7 +115,7 @@ export const ADDITIONAL_SERVICES: DentalServiceCard[] = [
     category: "Smile Alignment",
     description:
       "Orthodontic assessments and alignment options designed to support bite harmony and a neat, confident smile.",
-    imageSrc: "/images/clear-aligners-detail.jpg",
+    imageSrc: "/images/clear-aligners-detail.jfif",
     imageAlt: "Clear orthodontic aligner held up to show transparent discreet tooth alignment",
   },
   {
@@ -136,7 +124,7 @@ export const ADDITIONAL_SERVICES: DentalServiceCard[] = [
     category: "Implant Planning",
     description:
       "Dedicated implant consultations in partnership with Jaffna Dental Implant Centre to explore tooth replacement options.",
-    imageSrc: "/images/dental-implants-detail.jpg",
+    imageSrc: "/images/dental-implants-detail.jfif",
     imageAlt: "Educational dental implant model demonstrating crown and titanium fixture placement",
   },
 ];

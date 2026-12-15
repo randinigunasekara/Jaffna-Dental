@@ -25,9 +25,9 @@ export function ServicesSection() {
   return (
     <section
       id="services"
-      className="scroll-mt-24 bg-cream py-20 sm:py-24 lg:py-28"
+      className="scroll-mt-24 bg-cream py-8 sm:py-10 lg:py-12"
     >
-      <div className="mx-auto w-full max-w-[1920px] px-4 sm:px-6 lg:px-[0.5in]">
+      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <MotionWrapper>
           <SectionHeading
             eyebrow={SERVICES_SECTION_COPY.eyebrow}
@@ -37,7 +37,7 @@ export function ServicesSection() {
         </MotionWrapper>
 
         {/* Two Large Alternating Featured Treatment Showcases */}
-        <div className="mt-14 space-y-12 lg:space-y-16">
+        <div className="mt-8 space-y-6 lg:space-y-8">
           {FEATURED_SERVICES.map((showcase, index) => {
             const isReversed = index % 2 === 1;
 
@@ -54,7 +54,7 @@ export function ServicesSection() {
                 className="overflow-hidden rounded-[2rem] border border-border-warm bg-white p-6 shadow-[0_18px_46px_-24px_rgba(53,35,21,0.16)] sm:p-8 lg:p-10"
               >
                 <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-12">
-                  {/* Visual Showcase Column: Primary Image + Close-Up Detail Inset */}
+                  {/* Primary Treatment Image */}
                   <div
                     className={cn(
                       "relative lg:col-span-6",
@@ -80,27 +80,6 @@ export function ServicesSection() {
                       </span>
                     </div>
 
-                    {/* Supporting Close-Up Treatment Image */}
-                    <div
-                      className={cn(
-                        "mt-4 flex items-center gap-4 rounded-2xl border border-border-warm bg-cream/85 p-3 sm:absolute sm:-bottom-5 sm:mt-0 sm:w-52 sm:flex-col sm:items-stretch sm:gap-2 sm:border-white sm:bg-white sm:p-2 sm:shadow-[0_18px_36px_-14px_rgba(53,35,21,0.28)]",
-                        isReversed ? "sm:left-5" : "sm:right-5"
-                      )}
-                    >
-                      <div className="relative h-16 w-20 shrink-0 overflow-hidden rounded-xl bg-beige sm:h-28 sm:w-full">
-                        <Image
-                          src={showcase.detailImage.src}
-                          alt={showcase.detailImage.alt}
-                          fill
-                          loading="lazy"
-                          sizes="220px"
-                          className="object-cover"
-                        />
-                      </div>
-                      <p className="text-xs font-semibold text-brown sm:px-1 sm:pb-0.5 sm:text-center">
-                        {showcase.tag}
-                      </p>
-                    </div>
                   </div>
 
                   {/* Editorial Content Column */}
@@ -161,7 +140,7 @@ export function ServicesSection() {
         </div>
 
         {/* Additional Dental Services Grid (6 Image Cards) */}
-        <div className="mt-16 pt-4 lg:mt-20">
+        <div className="mt-8 pt-2 lg:mt-12">
           <MotionWrapper>
             <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
               <div>

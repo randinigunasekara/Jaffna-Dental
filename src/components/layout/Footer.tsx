@@ -5,7 +5,7 @@ import { ClinicLogo } from "@/components/ui/ClinicLogo";
 export function Footer() {
   return (
     <footer className="bg-brown text-cream">
-      <div className="mx-auto w-full max-w-[1920px] px-4 py-14 sm:px-6 lg:px-[0.5in] lg:py-16">
+      <div className="mx-auto w-full max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-12 lg:gap-8">
           {/* Column 1 – Brand */}
           <div className="space-y-5 lg:col-span-5">

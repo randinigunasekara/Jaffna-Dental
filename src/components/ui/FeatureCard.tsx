@@ -41,7 +41,7 @@ export function FeatureCard({
       whileHover={{ y: -4 }}
       transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
       className={cn(
-        "group flex h-full flex-col rounded-2xl border border-border-warm transition-all duration-300 hover:border-teal/35 hover:shadow-[0_18px_36px_-18px_rgba(53,35,21,0.18)]",
+        "group flex h-full flex-col rounded-3xl border border-border-warm transition-all duration-300 hover:border-teal/35 hover:shadow-[0_18px_36px_-18px_rgba(53,35,21,0.18)]",
         variant === "cream"
           ? "bg-cream/85 hover:bg-cream shadow-[0_8px_24px_-16px_rgba(53,35,21,0.12)]"
           : "bg-white shadow-[0_10px_28px_-18px_rgba(53,35,21,0.14)]",

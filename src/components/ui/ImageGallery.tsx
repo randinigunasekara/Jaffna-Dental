@@ -50,7 +50,7 @@ export function ImageGallery() {
             className="group relative aspect-[4/3] w-full overflow-hidden rounded-[1.5rem] border border-border-warm bg-beige shadow-[0_16px_38px_-20px_rgba(53,35,21,0.22)] sm:aspect-[4/4.2]"
           >
             <Image
-              src="/images/dentist-consultation.jpg"
+              src="/images/dentist-consultation.jfif"
               alt="Dentist consulting with a smiling patient while explaining dental treatment options"
               fill
               loading="lazy"

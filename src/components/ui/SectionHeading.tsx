@@ -25,7 +25,7 @@ export function SectionHeading({
     >
       <div
         className={cn(
-          "inline-flex items-center gap-2 text-xs font-semibold tracking-[0.18em] text-teal uppercase",
+          "inline-flex items-center gap-2 text-[11px] font-semibold tracking-[0.2em] text-teal uppercase",
           align === "center" && "justify-center"
         )}
       >
@@ -33,7 +33,7 @@ export function SectionHeading({
         <span>{eyebrow}</span>
       </div>
 
-      <h2 className="font-serif text-3xl font-semibold tracking-tight text-brown sm:text-4xl lg:text-[2.6rem] lg:leading-[1.15]">
+      <h2 className="font-serif text-3xl leading-[1.15] font-semibold tracking-tight text-brown sm:text-4xl lg:text-[2.6rem]">
         {title}
       </h2>
 

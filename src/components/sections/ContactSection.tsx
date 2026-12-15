@@ -16,10 +16,10 @@ export function ContactSection() {
   return (
     <section
       id="contact"
-      className="scroll-mt-24 bg-cream py-20 sm:py-24 lg:py-28"
+      className="scroll-mt-24 bg-cream py-8 sm:py-10 lg:py-12"
     >
-      <div className="mx-auto w-full max-w-[1920px] px-4 sm:px-6 lg:px-[0.5in]">
-        <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12 xl:gap-14">
+      <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="grid items-center gap-6 lg:grid-cols-12 lg:gap-8 xl:gap-10">
           {/* Left Side: Clinic Contact Information */}
           <MotionWrapper className="lg:col-span-5">
             <SectionHeading
