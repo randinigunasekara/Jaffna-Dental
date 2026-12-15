@@ -1,13 +1,14 @@
 export interface NavItem {
   label: string;
   href: string;
+  sectionId: string;
 }
 
-export interface ClinicApproachPillar {
+export interface HighlightItem {
   id: string;
   title: string;
   description: string;
-  icon: "message" | "shield";
+  icon: "heart" | "sparkles" | "handshake" | "message" | "shield" | "mapPin";
 }
 
 export const CLINIC_INFO = {
@@ -16,8 +17,9 @@ export const CLINIC_INFO = {
   doctorName: "Dr. Purushothaman",
   partnerName: "Jaffna Dental Implant Centre",
   partnerLine: "In partnership with Jaffna Dental Implant Centre",
-  partnerBadgeLabel: "Jaffna Dental Implant Centre Partner",
-  partnerSupportLabel: "Doctor · Health & Beauty",
+  partnerBannerHeading: "In Partnership with Jaffna Dental Implant Centre",
+  partnerBannerText:
+    "Working together to provide access to specialised implant and orthodontic treatment options.",
   addressShort: "181 KKS Road, Jaffna",
   addressRegion: "Northern Province, Sri Lanka.",
   addressFull: "181 KKS Road, Jaffna, Northern Province, Sri Lanka",
@@ -27,53 +29,100 @@ export const CLINIC_INFO = {
   phoneHref: "tel:0759759828",
   email: "jdcphotos123@gmail.com",
   emailHref: "mailto:jdcphotos123@gmail.com",
-  categoryBadge: "Medical & Health – Jaffna",
-  followersBadge: "191 Community Followers",
-  followersShort: "191 Followers",
-  specialtyFocus: "Implants & Care",
-  quote: "We are happy to provide a world-class treatment to our society.",
+  heroBrandBadge: "MEDICAL & HEALTH – JAFFNA",
+  heroFollowersBadge: "191 Community Followers",
   heroHeading: "World-Class Dental Care for Our Jaffna Community",
   heroDescription:
     "Led by Dr. Purushothaman in partnership with Jaffna Dental Implant Centre, we deliver gentle preventive dentistry, clear aligners, and permanent dental implants at 181 KKS Road, Jaffna.",
-  approachLabel: "OUR APPROACH",
-  approachHeading: "Trusted Clinical Standards Right on KKS Road",
-  approachDescription:
-    "Located centrally at 181 KKS Road in Jaffna, our clinic combines everyday family dentistry with specialized restorative and orthodontic care alongside Jaffna Dental Implant Centre.",
   footerDescription:
-    "Providing gentle preventive dentistry, custom clear aligners, and permanent dental implants for families across Jaffna in partnership with Jaffna Dental Implant Centre.",
+    "Providing gentle preventive dentistry, clear aligners, and permanent dental implants for families in Jaffna alongside Jaffna Dental Implant Centre.",
+  creditName: "Global Pearl Ventures",
+  creditUrl: "https://globalpearlventures.com/",
 } as const;
 
 export const NAV_ITEMS: NavItem[] = [
-  { label: "Home", href: "#home" },
-  { label: "About Us", href: "#about" },
-  { label: "Services", href: "#services" },
-  { label: "Why Choose Us", href: "#why-choose-us" },
-  { label: "Contact", href: "#contact" },
+  { label: "Home", href: "#home", sectionId: "home" },
+  { label: "About Us", href: "#about", sectionId: "about" },
+  { label: "Services", href: "#services", sectionId: "services" },
+  { label: "Why Choose Us", href: "#why-choose-us", sectionId: "why-choose-us" },
+  { label: "Contact", href: "#contact", sectionId: "contact" },
 ];
 
-export const APPROACH_PILLARS: ClinicApproachPillar[] = [
+export const ABOUT_SECTION_COPY = {
+  eyebrow: "ABOUT OUR CLINIC",
+  heading: "Dedicated to Creating Healthy and Confident Smiles.",
+  paragraphOne:
+    "Jaffna Dental Clinic, led by Dr. Purushothaman, is committed to providing dental care for the Jaffna community. Located at 181 KKS Road, our clinic offers general dental services alongside specialised treatment options in partnership with Jaffna Dental Implant Centre.",
+  paragraphTwo:
+    "Our approach focuses on understanding each patient's dental needs, explaining available treatment options and creating a comfortable experience throughout their dental care journey.",
+  ctaLabel: "Explore Our Services",
+} as const;
+
+export const ABOUT_HIGHLIGHTS: HighlightItem[] = [
+  {
+    id: "patient-centred-care",
+    title: "Patient-Centred Care",
+    description:
+      "Understanding individual dental needs and providing appropriate treatment guidance.",
+    icon: "heart",
+  },
+  {
+    id: "comprehensive-services",
+    title: "Comprehensive Dental Services",
+    description:
+      "A range of dental treatments to support everyday oral health.",
+    icon: "sparkles",
+  },
+  {
+    id: "specialised-options",
+    title: "Specialised Treatment Options",
+    description:
+      "Access to orthodontic and implant treatment options through the clinic's partnership.",
+    icon: "handshake",
+  },
+];
+
+export const WHY_CHOOSE_SECTION_COPY = {
+  eyebrow: "WHY CHOOSE US",
+  heading: "Your Smile Deserves Thoughtful Dental Care.",
+  description:
+    "At Jaffna Dental Clinic, we focus on providing a welcoming environment, clear communication and dental treatment options that support your oral health.",
+} as const;
+
+export const WHY_CHOOSE_FEATURES: HighlightItem[] = [
+  {
+    id: "patient-focused-approach",
+    title: "Patient-Focused Approach",
+    description:
+      "Understanding your concerns and providing care based on your individual dental needs.",
+    icon: "heart",
+  },
   {
     id: "clear-communication",
     title: "Clear Communication",
     description:
-      "Transparent treatment plans explained in English or Tamil.",
+      "Explaining treatment options and procedures in a simple and understandable way.",
     icon: "message",
   },
   {
-    id: "clinical-hygiene",
-    title: "Clinical Hygiene",
+    id: "comprehensive-dental-care",
+    title: "Comprehensive Dental Care",
     description:
-      "Strict sterilization protocols for every consultation and procedure.",
+      "Access to general dental services and specialised treatment options.",
     icon: "shield",
+  },
+  {
+    id: "convenient-location",
+    title: "Convenient Jaffna Location",
+    description: "Conveniently located at 181 KKS Road, Jaffna.",
+    icon: "mapPin",
   },
 ];
 
-export const TREATMENT_FORM_OPTIONS = [
-  "Routine Checkup & Tartar Removal",
-  "Clear Aligners",
-  "Dental Implants",
-  "General Dental Consultation",
-  "Other Treatments",
-] as const;
-
-export type TreatmentOption = (typeof TREATMENT_FORM_OPTIONS)[number];
+export const CONTACT_SECTION_COPY = {
+  eyebrow: "VISIT US",
+  heading: "Find Our Clinic in Jaffna",
+  description:
+    "Conveniently located on Kankesanthurai (KKS) Road, Jaffna. Get in touch with our clinic for information about our dental services and treatment options.",
+  mapsButtonLabel: "Find Us on Google Maps",
+} as const;

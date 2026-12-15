@@ -1,4 +1,4 @@
-import { Handshake, Mail, MapPin, Phone, ExternalLink } from "lucide-react";
+import { ExternalLink, Handshake, Mail, MapPin, Phone } from "lucide-react";
 import { CLINIC_INFO, NAV_ITEMS } from "@/data/clinic";
 import { ClinicLogo } from "@/components/ui/ClinicLogo";
 
@@ -7,7 +7,7 @@ export function Footer() {
     <footer className="bg-brown text-cream">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-12 lg:gap-8">
-          {/* Clinic Brand & Partnership */}
+          {/* Column 1 – Brand */}
           <div className="space-y-5 lg:col-span-5">
             <ClinicLogo variant="dark" />
 
@@ -16,15 +16,18 @@ export function Footer() {
             </p>
 
             <div className="inline-flex items-center gap-2.5 rounded-2xl border border-cream/15 bg-white/5 px-4 py-2.5 text-xs font-medium text-cream/90">
-              <Handshake className="h-4 w-4 shrink-0 text-yellow" aria-hidden="true" />
+              <Handshake
+                className="h-4 w-4 shrink-0 text-yellow"
+                aria-hidden="true"
+              />
               <span>{CLINIC_INFO.partnerLine}</span>
             </div>
           </div>
 
-          {/* Quick Navigation */}
+          {/* Column 2 – Quick Links */}
           <div className="lg:col-span-3">
             <h3 className="text-xs font-semibold tracking-[0.18em] text-yellow uppercase">
-              Quick Navigation
+              Quick Links
             </h3>
             <ul className="mt-5 space-y-3">
               {NAV_ITEMS.map((item) => (
@@ -37,21 +40,13 @@ export function Footer() {
                   </a>
                 </li>
               ))}
-              <li>
-                <a
-                  href="#updates"
-                  className="text-sm text-cream/80 transition-colors hover:text-yellow"
-                >
-                  Recent Clinic Updates
-                </a>
-              </li>
             </ul>
           </div>
 
-          {/* Direct Contact Details */}
+          {/* Column 3 – Contact Information */}
           <div className="lg:col-span-4">
             <h3 className="text-xs font-semibold tracking-[0.18em] text-yellow uppercase">
-              Visit & Contact
+              Contact Information
             </h3>
             <ul className="mt-5 space-y-4 text-sm">
               <li>
@@ -111,14 +106,22 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Bottom Legal Bar */}
-        <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-cream/15 pt-7 text-xs text-cream/65 sm:flex-row sm:items-center">
+        {/* Bottom Copyright & Credit Bar */}
+        <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-cream/15 pt-7 text-xs text-cream/70 sm:flex-row sm:items-center">
           <p>
             © {new Date().getFullYear()} {CLINIC_INFO.name} –{" "}
             {CLINIC_INFO.subtitle}. All rights reserved.
           </p>
-          <p className="text-cream/60">
-            {CLINIC_INFO.addressShort} · {CLINIC_INFO.partnerName}
+          <p className="text-cream/70">
+            Powered by{" "}
+            <a
+              href={CLINIC_INFO.creditUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-cream underline decoration-cream/30 underline-offset-4 transition-colors hover:text-yellow hover:decoration-yellow"
+            >
+              {CLINIC_INFO.creditName}
+            </a>
           </p>
         </div>
       </div>
