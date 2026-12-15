@@ -36,7 +36,7 @@ export function ContactCard({
         <p className="text-xs font-semibold tracking-wider text-muted uppercase">
           {label}
         </p>
-        <p className="mt-1 break-words text-base font-semibold text-brown transition-colors group-hover:text-teal">
+        <p className="mt-1 whitespace-nowrap text-base font-semibold text-brown transition-colors group-hover:text-teal">
           {value}
         </p>
         {secondaryValue && (

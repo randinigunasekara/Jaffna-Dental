@@ -74,7 +74,7 @@ export function HeroSection() {
                 whileHover={prefersReducedMotion ? undefined : { y: -2 }}
                 whileTap={prefersReducedMotion ? undefined : { scale: 0.99 }}
                 href={CLINIC_INFO.phoneHref}
-                className="inline-flex items-center justify-center gap-2.5 rounded-full bg-yellow px-7 py-4 text-sm font-semibold text-brown shadow-[0_12px_28px_-14px_rgba(53,35,21,0.38)] transition-colors hover:bg-yellow-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal sm:text-[0.95rem]"
+                className="inline-flex shrink-0 items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-yellow px-7 py-4 text-sm font-semibold text-brown shadow-[0_12px_28px_-14px_rgba(53,35,21,0.38)] transition-colors hover:bg-yellow-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal sm:text-[0.95rem]"
               >
                 <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
                 <span>Call {CLINIC_INFO.phoneDisplay}</span>
@@ -107,7 +107,7 @@ export function HeroSection() {
                   <p className="text-[11px] font-semibold tracking-wider text-muted uppercase">
                     Location
                   </p>
-                  <p className="mt-0.5 text-sm font-semibold text-brown group-hover:text-teal">
+                  <p className="mt-0.5 whitespace-nowrap text-sm font-semibold text-brown group-hover:text-teal">
                     {CLINIC_INFO.addressShort}
                   </p>
                 </div>
@@ -125,7 +125,7 @@ export function HeroSection() {
                   <p className="text-[11px] font-semibold tracking-wider text-muted uppercase">
                     Direct Line
                   </p>
-                  <p className="mt-0.5 text-sm font-semibold text-brown group-hover:text-teal">
+                  <p className="mt-0.5 whitespace-nowrap text-sm font-semibold text-brown group-hover:text-teal">
                     {CLINIC_INFO.phoneDisplay}
                   </p>
                 </div>
@@ -175,12 +175,13 @@ export function HeroSection() {
             {/* Primary Large Hero Photograph with Parallax */}
             <div className="relative">
               <ParallaxImage
-                src="/images/hero-clinic.jpg"
+                src="/images/hero.png"
                 alt="Sunlit modern dental treatment suite with calm warm architectural interior"
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 priority
                 offset={18}
-                containerClassName="aspect-[4/4.1] sm:aspect-[4/3.6] w-full rounded-[2rem] border border-border-warm shadow-[0_28px_64px_-24px_rgba(53,35,21,0.3)]"
+                disableZoom
+                containerClassName="aspect-[3/2] w-full rounded-[2rem] border border-border-warm shadow-[0_28px_64px_-24px_rgba(53,35,21,0.3)]"
               />
 
               {/* Top-Left Location & Specialty Labels */}

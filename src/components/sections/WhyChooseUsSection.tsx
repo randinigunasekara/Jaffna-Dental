@@ -134,7 +134,7 @@ export function WhyChooseUsSection() {
               <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
                 <a
                   href={CLINIC_INFO.phoneHref}
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-yellow px-6 py-3.5 text-sm font-semibold text-brown shadow-xs transition-colors hover:bg-yellow-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
+                  className="inline-flex shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-yellow px-6 py-3.5 text-sm font-semibold text-brown shadow-xs transition-colors hover:bg-yellow-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow"
                 >
                   <Phone className="h-4 w-4" aria-hidden="true" />
                   <span>Call {CLINIC_INFO.phoneDisplay}</span>

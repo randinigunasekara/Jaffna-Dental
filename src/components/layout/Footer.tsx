@@ -84,7 +84,7 @@ export function Footer() {
                     className="h-4 w-4 shrink-0 text-teal"
                     aria-hidden="true"
                   />
-                  <span className="font-medium text-cream hover:text-yellow">
+                  <span className="whitespace-nowrap font-medium text-cream hover:text-yellow">
                     {CLINIC_INFO.phoneDisplay}
                   </span>
                 </a>

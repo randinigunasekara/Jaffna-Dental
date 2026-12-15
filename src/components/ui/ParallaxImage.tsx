@@ -16,6 +16,7 @@ interface ParallaxImageProps {
   sizes: string;
   priority?: boolean;
   offset?: number;
+  disableZoom?: boolean;
   containerClassName?: string;
   imageClassName?: string;
 }
@@ -26,6 +27,7 @@ export function ParallaxImage({
   sizes,
   priority = false,
   offset = 24,
+  disableZoom = false,
   containerClassName,
   imageClassName,
 }: ParallaxImageProps) {
@@ -52,7 +54,9 @@ export function ParallaxImage({
         style={{ y }}
         className={cn(
           "relative h-full w-full",
-          !prefersReducedMotion && "scale-[1.09] will-change-transform"
+          !disableZoom &&
+            !prefersReducedMotion &&
+            "scale-[1.09] will-change-transform"
         )}
       >
         <Image

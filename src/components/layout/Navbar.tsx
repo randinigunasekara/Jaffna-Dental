@@ -105,7 +105,7 @@ export function Navbar() {
 
           <a
             href={CLINIC_INFO.phoneHref}
-            className="inline-flex items-center gap-1.5 font-semibold text-cream transition-colors hover:text-yellow"
+            className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap font-semibold text-cream transition-colors hover:text-yellow"
           >
             <Phone
               className="h-3.5 w-3.5 shrink-0 text-yellow"
@@ -277,7 +277,9 @@ export function Navbar() {
                     className="flex w-full items-center justify-center gap-2 rounded-full border border-border-warm bg-cream px-5 py-3 text-sm font-semibold text-brown transition-colors hover:border-teal/40 hover:text-teal"
                   >
                     <Phone className="h-4 w-4 text-teal" aria-hidden="true" />
-                    <span>Call {CLINIC_INFO.phoneDisplay}</span>
+                    <span className="whitespace-nowrap">
+                      Call {CLINIC_INFO.phoneDisplay}
+                    </span>
                   </a>
 
                   <p className="pt-1 text-center text-xs text-muted">
