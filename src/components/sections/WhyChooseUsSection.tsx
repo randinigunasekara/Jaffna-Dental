@@ -27,7 +27,7 @@ export function WhyChooseUsSection() {
       id="why-choose-us"
       className="scroll-mt-24 border-y border-border-warm/70 bg-white py-20 sm:py-24 lg:py-28"
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto w-full max-w-[1920px] px-4 sm:px-6 lg:px-[0.5in]">
         <MotionWrapper>
           <SectionHeading
             eyebrow={WHY_CHOOSE_SECTION_COPY.eyebrow}

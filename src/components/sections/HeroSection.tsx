@@ -33,7 +33,7 @@ export function HeroSection() {
         className="pointer-events-none absolute -bottom-28 -left-24 h-80 w-80 rounded-full bg-teal/[0.06] blur-3xl"
       />
 
-      <div className="relative mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="relative mx-auto w-full max-w-[1920px] px-4 sm:px-6 lg:px-[0.5in]">
         <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-12 xl:gap-16">
           {/* Left Column: Editorial Heading, Description & Contact Info */}
           <motion.div

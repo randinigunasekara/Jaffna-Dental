@@ -79,7 +79,7 @@ export function Navbar() {
     <header className="sticky top-0 z-50 w-full">
       {/* Top Information Bar */}
       <div className="bg-brown text-white">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-6 gap-y-1 px-4 py-2 text-xs sm:px-6 lg:px-8">
+        <div className="mx-auto flex w-full max-w-[1920px] flex-wrap items-center justify-between gap-x-6 gap-y-1 px-4 py-2 text-xs sm:px-6 lg:px-[0.5in]">
           <div className="flex flex-wrap items-center gap-x-5 gap-y-1">
             <a
               href={CLINIC_INFO.googleMapsUrl}
@@ -126,7 +126,7 @@ export function Navbar() {
             : "border-transparent bg-cream/80 backdrop-blur-sm"
         )}
       >
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6 lg:px-8">
+        <div className="mx-auto flex w-full max-w-[1920px] items-center justify-between gap-4 px-4 py-3.5 sm:px-6 lg:px-[0.5in]">
           <a
             href="#home"
             className="rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal"
@@ -236,7 +236,7 @@ export function Navbar() {
               transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
               className="overflow-hidden border-t border-border-warm bg-white lg:hidden"
             >
-              <div className="mx-auto max-w-7xl space-y-4 px-4 py-5 sm:px-6">
+              <div className="mx-auto w-full max-w-[1920px] space-y-4 px-4 py-5 sm:px-6">
                 <ul className="space-y-1">
                   {NAV_ITEMS.map((item) => {
                     const isActive = activeSection === item.sectionId;
