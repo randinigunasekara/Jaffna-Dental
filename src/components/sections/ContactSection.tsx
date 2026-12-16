@@ -72,7 +72,7 @@ export function ContactSection() {
             <div className="group relative overflow-hidden rounded-[2rem] border border-border-warm bg-white shadow-[0_24px_56px_-24px_rgba(53,35,21,0.26)]">
               <div className="relative aspect-[4/3] w-full overflow-hidden bg-beige sm:aspect-[16/11]">
                 <Image
-                  src="/images/clinic-exterior.jpg"
+                  src="/images/clinic-exterior.jfif"
                   alt="Welcoming modern dental clinic reception desk with warm neutral tones"
                   fill
                   loading="lazy"

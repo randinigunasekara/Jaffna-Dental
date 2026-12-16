@@ -28,16 +28,8 @@ export function WhyChooseUsSection() {
       className="bg-porcelain scroll-mt-24 border-y border-border-warm/80 py-8 sm:py-10 lg:py-12"
     >
       <div className="mx-auto w-full px-4 sm:px-6 lg:px-[0.75in]">
-        <MotionWrapper>
-          <SectionHeading
-            eyebrow={WHY_CHOOSE_SECTION_COPY.eyebrow}
-            title={WHY_CHOOSE_SECTION_COPY.heading}
-            description={WHY_CHOOSE_SECTION_COPY.description}
-          />
-        </MotionWrapper>
-
-        {/* Balanced Split-Screen Layout */}
-        <div className="mt-8 grid items-center gap-6 lg:grid-cols-12 lg:gap-8">
+        {/* Split Layout: Photo left, Heading + Cards right */}
+        <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-12">
           {/* Left Side: Consultation Photo + Overlapping Equipment Photo with Parallax */}
           <motion.div
             initial={{ opacity: 0, y: prefersReducedMotion ? 0 : 20 }}
@@ -47,10 +39,10 @@ export function WhyChooseUsSection() {
               duration: prefersReducedMotion ? 0.25 : 0.65,
               ease: EASE,
             }}
-            className="relative lg:col-span-5"
+            className="relative order-2 lg:order-1 lg:col-span-5"
           >
             <ParallaxImage
-              src="/images/why-choose-consultation.jpg"
+              src="/images/Dentist’s Eye View at Work.png"
               alt="Dentist speaking reassuringly with a smiling patient during a calm dental consultation"
               sizes="(max-width: 1024px) 100vw, 42vw"
               offset={20}
@@ -75,15 +67,23 @@ export function WhyChooseUsSection() {
             </div>
           </motion.div>
 
-          {/* Right Side: Four Patient-Care Feature Cards */}
-          <div className="lg:col-span-7 lg:pl-4">
+          {/* Right Side: Heading + Four Patient-Care Feature Cards */}
+          <div className="order-1 lg:order-2 lg:col-span-7">
+            <MotionWrapper>
+              <SectionHeading
+                eyebrow={WHY_CHOOSE_SECTION_COPY.eyebrow}
+                title={WHY_CHOOSE_SECTION_COPY.heading}
+                description={WHY_CHOOSE_SECTION_COPY.description}
+              />
+            </MotionWrapper>
+
             <StaggerContainer
               staggerDelay={0.08}
-              className="grid grid-cols-1 gap-5 sm:grid-cols-2"
+              className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2"
             >
               {WHY_CHOOSE_FEATURES.map((feature) => (
                 <StaggerItem key={feature.id} className="h-full">
-                  <FeatureCard item={feature} variant="cream" />
+                  <FeatureCard item={feature} variant="cream" compact />
                 </StaggerItem>
               ))}
             </StaggerContainer>
