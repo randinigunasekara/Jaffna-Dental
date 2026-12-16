@@ -45,18 +45,6 @@ export function HeroSection() {
             }}
             className="lg:col-span-6"
           >
-            {/* Brand & Community Badges */}
-            <div className="flex flex-wrap items-center gap-2.5">
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-teal/25 bg-white/90 px-3.5 py-1.5 text-[11px] font-semibold tracking-[0.12em] text-teal uppercase shadow-2xs">
-                <Stethoscope className="h-3.5 w-3.5" aria-hidden="true" />
-                <span>{CLINIC_INFO.heroBrandBadge}</span>
-              </span>
-
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-yellow/55 bg-yellow-soft/65 px-3.5 py-1.5 text-xs font-semibold text-brown shadow-2xs">
-                <Users className="h-3.5 w-3.5 text-teal" aria-hidden="true" />
-                <span>{CLINIC_INFO.heroFollowersBadge}</span>
-              </span>
-            </div>
 
             {/* Large Editorial Heading */}
             <h1 className="mt-6 font-serif text-4xl font-semibold tracking-tight text-brown sm:text-5xl lg:text-[3.35rem] xl:text-[3.7rem] xl:leading-[1.08]">

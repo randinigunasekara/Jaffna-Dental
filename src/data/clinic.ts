@@ -29,8 +29,6 @@ export const CLINIC_INFO = {
   phoneHref: "tel:0759759828",
   email: "jaffnaimplant@gmail.com",
   emailHref: "mailto:jaffnaimplant@gmail.com",
-  heroBrandBadge: "MEDICAL & HEALTH – JAFFNA",
-  heroFollowersBadge: "191 Community Followers",
   heroHeading: "World-Class Dental Care for Our Jaffna Community",
   heroDescription:
     "Led by Dr. Purushothaman in partnership with Jaffna Dental Implant Centre, we deliver gentle preventive dentistry, clear aligners, and permanent dental implants at 181 KKS Road, Jaffna.",
@@ -71,14 +69,14 @@ export const ABOUT_HIGHLIGHTS: HighlightItem[] = [
     title: "Comprehensive Dental Services",
     description:
       "A range of dental treatments to support everyday oral health.",
-    icon: "sparkles",
+    icon: "heart",
   },
   {
     id: "specialised-options",
     title: "Specialised Treatment Options",
     description:
       "Access to orthodontic and implant treatment options through the clinic's partnership.",
-    icon: "handshake",
+    icon: "heart",
   },
 ];
 
